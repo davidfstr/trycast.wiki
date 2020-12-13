@@ -5,7 +5,7 @@
     * Beef up test suite:
         * [ ] Support TypedDicts that inherit from another TypedDict
         * [ ] Support TypedDicts that have total=False
-    * [ ] Write Sphinx documentation and post on ReadTheDocs
+    * [ ] Write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
     * Enhance to use TypeForm
         * [ ] ▶︎ Implement TypeForm support in mypy (in mypy_extensions) -- https://github.com/python/mypy/issues/9773
         * [ ] Revise {trycast, matchcast} signatures to use TypeForm
