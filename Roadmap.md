@@ -3,26 +3,33 @@
 * [x] Reserve PyPI module name
 * In parallel:
     * Enhance compatibility:
-        * [x] Support earlier Python 3.x versions back to 3.6
-        * [ ] Support Python 3.6-3.7 when typing_extensions package is not available
+        * [x] Support earlier Python 3.x versions back to 3.6, and 3.9
+        * [ ] Support Python 3.6-3.7 **when typing_extensions package is not available**
     * Beef up test suite:
         * [ ] Support TypedDicts that inherit from another TypedDict
         * [ ] Support TypedDicts that have total=False
-    * [ ] Write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
+        * [ ] Release 0.x.0 version of trycast
+    * Improve documentation:
+        * [ ] Write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
+        * [ ] Add developer documentation to README:
+            * How to checkout, setup local virtualenv, and install dependencies with Poetry.
+            * How to test within a virtualenv.
+            * How to run tests across all supported Python versions with tox.
+        * [ ] Release 0.x.1 version of trycast. Upgrade Development Status to 4 - Beta.
     * Enhance to use TypeForm
         * [ ] ▶︎ Implement TypeForm support in mypy (in mypy_extensions) -- https://github.com/python/mypy/issues/9773
         * [ ] Revise {trycast, matchcast} signatures to use TypeForm
-        * [ ] Release 0.1.0 version of trycast
+        * [ ] Release 0.y.0 version of trycast
         * Standardize TypeForm:
             * [ ] Draft/shepherd PEP for TypeForm so that it can move to typing module
             * [ ] Wait for a Python 3.x to be released with TypeForm in typing
             * [ ] Revise imports of TypeForm to pull from typing module instead of mypy_extensions when possible
-            * [ ] Release 1.0+ version of trycast
+            * [ ] Release 0.y.1 version of trycast
     * Enhance to use TypeGuard
-        * [ ] Shepherd TypeGuard PEP to approval, *with* keyword syntax
+        * [ ] Shepherd TypeGuard PEP to approval, **with keyword syntax**
         * [ ] (?) Volunteer to assist with implementation of TypeGuard in mypy, if would be helpful
         * [ ] Revise {matchcast} signature to use TypeGuard
-        * [ ] Release 1.0 version of trycast
+        * [ ] Release 1.0.0 version of trycast. Upgrade Development Status to 5 - Production/Stable.
 
 ## Beyond 1.0
 
@@ -58,3 +65,5 @@
         * [ ] typing.ContextManager
         * ... (many more)
     * [ ] [Protocols](https://docs.python.org/3/library/typing.html#protocols)
+    * –––
+    * [ ] Release 2.0.0 version of trycast.
