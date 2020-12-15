@@ -2,6 +2,9 @@
 
 * [x] Reserve PyPI module name
 * In parallel:
+    * Enhance compatibility:
+        * [x] Support earlier Python 3.x versions back to 3.6
+        * [ ] Support Python 3.6-3.7 when typing_extensions package is not available
     * Beef up test suite:
         * [ ] Support TypedDicts that inherit from another TypedDict
         * [ ] Support TypedDicts that have total=False
@@ -20,7 +23,6 @@
         * [ ] (?) Volunteer to assist with implementation of TypeGuard in mypy, if would be helpful
         * [ ] Revise {matchcast} signature to use TypeGuard
         * [ ] Release 1.0 version of trycast
-    * [ ] Add support for earlier Python 3.x versions back to the earliest supported 3.x (currently 3.6)
 
 ## Beyond 1.0
 
