@@ -7,7 +7,7 @@
         * [ ] Support Python 3.6-3.7 **when typing_extensions package is not available**
     * Beef up test suite:
         * [ ] Support TypedDicts that inherit from another TypedDict
-        * [ ] Support TypedDicts that have total=False
+        * [x] Support TypedDicts that have total=False
         * [ ] Release 0.x.0 version of trycast
     * Improve documentation:
         * [ ] Write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
