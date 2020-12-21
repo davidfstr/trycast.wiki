@@ -17,7 +17,10 @@
             * How to run tests across all supported Python versions with tox.
         * [ ] Release 0.x.1 version of trycast. Upgrade Development Status to 4 - Beta.
     * Enhance to use TypeForm
-        * [ ] Consider renaming `matchcast` -> `isform`, to be analogous to `isinstance`
+        * [ ] Consider renaming `matchcast` -> ...:
+            * `isform`, to be analogous to `isinstance` (i.e. the "subtype" relationship)
+            * `isconsistent`, to use the same language as [PEP 483](https://www.python.org/dev/peps/pep-0483/#summary-of-gradual-typing)
+            * `isassignable`, as a more-English version of "is consistent with"
         * –––
         * [ ] ▶︎ Implement TypeForm support in mypy (in mypy_extensions) -- https://github.com/python/mypy/issues/9773
         * [ ] Revise {trycast, matchcast} signatures to use TypeForm
