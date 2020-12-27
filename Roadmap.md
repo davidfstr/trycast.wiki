@@ -4,7 +4,7 @@
 * In parallel:
     * Enhance compatibility:
         * [x] Support earlier Python 3.x versions back to 3.6, and 3.9
-        * [ ] Support Python 3.6-3.7 **when typing_extensions package is not available**
+        * [x] Support Python 3.6-3.7 **when typing_extensions package is not available**
     * Beef up test suite:
         * [ ] Support TypedDicts that inherit from another TypedDict
         * [x] Support TypedDicts that have total=False
@@ -16,12 +16,7 @@
             * How to test within a virtualenv.
             * How to run tests across all supported Python versions with tox.
         * [ ] Release 0.x.1 version of trycast. Upgrade Development Status to 4 - Beta.
-    * Enhance to use TypeForm
-        * [ ] Consider renaming `matchcast` -> ...:
-            * `isform`, to be analogous to `isinstance` (i.e. the "subtype" relationship)
-            * `isconsistent`, to use the same language as [PEP 483](https://www.python.org/dev/peps/pep-0483/#summary-of-gradual-typing)
-            * `isassignable`, as a more-English version of "is consistent with"
-        * –––
+    * trycast: Enhance to use TypeForm
         * [ ] ▶︎ Implement TypeForm support in mypy (in mypy_extensions) -- https://github.com/python/mypy/issues/9773
         * [ ] Revise {trycast, matchcast} signatures to use TypeForm
         * [ ] Release 0.y.0 version of trycast
@@ -30,9 +25,14 @@
             * [ ] Wait for a Python 3.x to be released with TypeForm in typing
             * [ ] Revise imports of TypeForm to pull from typing module instead of mypy_extensions when possible
             * [ ] Release 0.y.1 version of trycast
-    * Enhance to use TypeGuard
-        * [ ] Shepherd TypeGuard PEP to approval, **with keyword syntax**
-        * [ ] (?) Volunteer to assist with implementation of TypeGuard in mypy, if would be helpful
+    * matchcast: Enhance to use TypeGuard
+        * [ ] Consider renaming `matchcast` -> ...:
+            * `isassignable`, as a more-English version of "is consistent with"
+            * `isform`, to be analogous to `isinstance` (i.e. the "subtype" relationship)
+            * `isconsistent`, to use the same language as [PEP 483](https://www.python.org/dev/peps/pep-0483/#summary-of-gradual-typing)
+        * –––
+        * [#] Shepherd TypeGuard PEP to approval, **with keyword syntax**
+        * [#] Volunteer to assist with implementation of TypeGuard in mypy, if would be helpful
         * [ ] Revise {matchcast} signature to use TypeGuard
         * [ ] Release 1.0.0 version of trycast. Upgrade Development Status to 5 - Production/Stable.
 
