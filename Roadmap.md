@@ -6,8 +6,10 @@
         * [x] Support earlier Python 3.x versions back to 3.6, and 3.9
         * [x] Support Python 3.6-3.7 **when typing_extensions package is not available**
     * Beef up test suite:
-        * [ ] Support TypedDicts that inherit from another TypedDict
+        * [x] Support TypedDicts that inherit from another TypedDict
         * [x] Support TypedDicts that have total=False
+        * [ ] Review how `complex` type-conformance is supposed to work in PEP 484. Add tests. Fix issues.
+        * [ ] Review remainder of PEP 484, looking for other edge cases to handle.
         * [ ] Release 0.x.0 version of trycast
     * Improve documentation:
         * [ ] Write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
@@ -17,7 +19,7 @@
             * How to run tests across all supported Python versions with tox.
         * [ ] Release 0.x.1 version of trycast. Upgrade Development Status to 4 - Beta.
     * trycast: Enhance to use TypeForm
-        * [ ] ▶︎ Implement TypeForm support in mypy (in mypy_extensions) -- https://github.com/python/mypy/issues/9773
+        * [ ] ▶︎ Implement TypeForm support in mypy -- https://github.com/python/mypy/issues/9773
         * [ ] Revise {trycast, matchcast} signatures to use TypeForm
         * [ ] Release 0.y.0 version of trycast
         * Standardize TypeForm:
