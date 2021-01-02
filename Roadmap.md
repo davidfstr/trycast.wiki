@@ -8,35 +8,35 @@
     * Beef up test suite, for JSON-like types:
         * [x] Support TypedDicts that inherit from another TypedDict
         * [x] Support TypedDicts that have total=False
-        * [ ] Release 0.x.0 version of trycast
-    * Beef up test suite, for non-JSON-like types:
-        * [ ] Review how `complex` type-conformance is supposed to work in PEP 484. Add tests. Fix issues.
-        * [ ] Review remainder of PEP 484, looking for other edge cases to handle.
+        * [x] Release 0.x.0 version of trycast
+    * [ ] Add `isassignable` function.
     * Improve documentation:
+        * [ ] Document **motivation** for using trycast vs other alternatives.
+            * Q: What's the benefit of using typed dictionaries instead of classes, named tuples, or other formats?
+            * A: Typed dictionaries are the natural form that JSON data comes in over the wire. They can be trivially serialized and deserialized (but not parsed) without any additional logic. For applications that use a lot of JSON data - such as web applications - using typed dictionaries is very convenient for representing data structures.
+        * –––
         * [ ] Write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
         * [ ] Add developer documentation to README:
             * How to checkout, setup local virtualenv, and install dependencies with Poetry.
             * How to test within a virtualenv.
             * How to run tests across all supported Python versions with tox.
         * [ ] Release 0.x.1 version of trycast. Upgrade Development Status to 4 - Beta.
+    * Beef up test suite, for non-JSON-like types:
+        * [ ] Review how `complex` type-conformance is supposed to work in PEP 484. Add tests. Fix issues.
+        * [ ] Review remainder of PEP 484, looking for other edge cases to handle.
     * trycast: Enhance to use TypeForm
         * [ ] ▶︎ Implement TypeForm support in mypy -- https://github.com/python/mypy/issues/9773
-        * [ ] Revise {trycast, matchcast} signatures to use TypeForm
+        * [ ] Revise {trycast, isassignable} signatures to use TypeForm
         * [ ] Release 0.y.0 version of trycast
         * Standardize TypeForm:
             * [ ] Draft/shepherd PEP for TypeForm so that it can move to typing module
             * [ ] Wait for a Python 3.x to be released with TypeForm in typing
             * [ ] Revise imports of TypeForm to pull from typing module instead of mypy_extensions when possible
             * [ ] Release 0.y.1 version of trycast
-    * matchcast: Enhance to use TypeGuard
-        * [ ] Consider renaming `matchcast` -> ...:
-            * `isassignable`, as a more-English version of "is consistent with"
-            * `isform`, to be analogous to `isinstance` (i.e. the "subtype" relationship)
-            * `isconsistent`, to use the same language as [PEP 483](https://www.python.org/dev/peps/pep-0483/#summary-of-gradual-typing)
-        * –––
+    * isassignable: Enhance to use TypeGuard
         * [#] Shepherd TypeGuard PEP to approval, **with keyword syntax**
         * [#] Volunteer to assist with implementation of TypeGuard in mypy, if would be helpful
-        * [ ] Revise {matchcast} signature to use TypeGuard
+        * [ ] Revise {isassignable} signature to use TypeGuard
         * [ ] Release 1.0.0 version of trycast. Upgrade Development Status to 5 - Production/Stable.
 
 ## Beyond 1.0
