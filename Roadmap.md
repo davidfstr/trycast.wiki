@@ -4,16 +4,14 @@
 * In parallel:
     * Enhance compatibility:
         * [x] Support earlier Python 3.x versions back to 3.6, and 3.9
-        * [x] Support Python 3.6-3.7 **when typing_extensions package is not available**
+        * [x] Support Python 3.6-3.7 when typing_extensions package is not available
     * Beef up test suite, for JSON-like types:
         * [x] Support TypedDicts that inherit from another TypedDict
         * [x] Support TypedDicts that have total=False
         * [x] Release 0.x.0 version of trycast
     * [ ] Add `isassignable` function.
     * Improve documentation:
-        * [ ] Document **motivation** for using trycast vs other alternatives.
-            * Q: What's the benefit of using typed dictionaries instead of classes, named tuples, or other formats?
-            * A: Typed dictionaries are the natural form that JSON data comes in over the wire. They can be trivially serialized and deserialized (but not parsed) without any additional logic. For applications that use a lot of JSON data - such as web applications - using typed dictionaries is very convenient for representing data structures.
+        * [x] Document **motivation** for using trycast vs other alternatives.
         * –––
         * [ ] Write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
         * [ ] Add developer documentation to README:
@@ -21,7 +19,7 @@
             * How to test within a virtualenv.
             * How to run tests across all supported Python versions with tox.
         * [ ] Release 0.x.1 version of trycast. Upgrade Development Status to 4 - Beta.
-    * Beef up test suite, for non-JSON-like types:
+    * (?) Beef up test suite, for non-JSON-like types:
         * [ ] Review how `complex` type-conformance is supposed to work in PEP 484. Add tests. Fix issues.
         * [ ] Review remainder of PEP 484, looking for other edge cases to handle.
     * trycast: Enhance to use TypeForm
