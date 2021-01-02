@@ -11,13 +11,16 @@
         * [x] Release 0.x.0 version of trycast
     * [ ] Add `isassignable` function.
     * Improve documentation:
-        * [x] Document **motivation** for using trycast vs other alternatives.
+        * [x] Document motivation for using trycast vs other alternatives.
         * –––
         * [ ] Write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
         * [ ] Add developer documentation to README:
             * How to checkout, setup local virtualenv, and install dependencies with Poetry.
             * How to test within a virtualenv.
             * How to run tests across all supported Python versions with tox.
+        * –––
+        * [ ] Add CI with GitHub Actions and add badge to README, pointed at master branch.
+        * –––
         * [ ] Release 0.x.1 version of trycast. Upgrade Development Status to 4 - Beta.
     * (?) Beef up test suite, for non-JSON-like types:
         * [ ] Review how `complex` type-conformance is supposed to work in PEP 484. Add tests. Fix issues.
