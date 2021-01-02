@@ -30,12 +30,11 @@
         * [ ] Revise {trycast, isassignable} signatures to use TypeForm
         * [ ] Release 0.y.0 version of trycast
         * Standardize TypeForm:
-            * [ ] Draft/shepherd PEP for TypeForm so that it can move to typing module
+            * [ ] ▶︎ Draft/shepherd PEP for TypeForm so that it can move to typing module
             * [ ] Wait for a Python 3.x to be released with TypeForm in typing
-            * [ ] Revise imports of TypeForm to pull from typing module instead of mypy_extensions when possible
+            * [ ] Revise imports of TypeForm to pull from typing module instead of typing_extensions when possible
             * [ ] Release 0.y.1 version of trycast
     * isassignable: Enhance to use TypeGuard
-        * [#] Shepherd TypeGuard PEP to approval, **with keyword syntax**
         * [#] Volunteer to assist with implementation of TypeGuard in mypy, if would be helpful
         * [ ] Revise {isassignable} signature to use TypeGuard
         * [ ] Release 1.0.0 version of trycast. Upgrade Development Status to 5 - Production/Stable.
