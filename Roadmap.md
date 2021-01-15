@@ -11,10 +11,11 @@
         * [x] Release 0.x.0 version of trycast
     * Support more JSON-like types:
         * dict-like types
-            * [ ] Mapping, Mapping[K, V] / MutableMapping, MutableMapping[K, V]
+            * [x] Mapping, Mapping[K, V] / MutableMapping, MutableMapping[K, V]
         * list-like types
-            * [ ] Sequence, Sequence[T] / MutableSequence, MutableSequence[T]
-            * [ ] Tuple[T, ...]
+            * [x] Sequence, Sequence[T] / MutableSequence, MutableSequence[T]
+            * [▶︎] Tuple[T, ...]
+            * [ ] Tuple[T1], Tuple[T1, T2], ...
     * Improve documentation:
         * [x] Document motivation for using trycast vs other alternatives.
         * –––
