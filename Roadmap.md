@@ -24,10 +24,10 @@
         * [ ] Release 0.x.1 version of trycast. Upgrade Development Status to 4 - Beta.
     * Support more JSON-like types:
         * dict-like types
-            [ ] Mapping, Mapping[K, V] / MutableMapping, MutableMapping[K, V]
+            * [ ] Mapping, Mapping[K, V] / MutableMapping, MutableMapping[K, V]
         * list-like types
-            [ ] Sequence, MutableSequence
-            [ ] Tuple[E, ...]
+            * [ ] Sequence, MutableSequence
+            * [ ] Tuple[E, ...]
     * trycast: Enhance to use TypeForm
         * [ ] ▶︎ Implement TypeForm support in mypy -- https://github.com/python/mypy/issues/9773
         * [ ] Revise {trycast, isassignable} signatures to use TypeForm
