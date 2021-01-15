@@ -9,7 +9,12 @@
         * [x] Support TypedDicts that inherit from another TypedDict
         * [x] Support TypedDicts that have total=False
         * [x] Release 0.x.0 version of trycast
-    * [ ] Add `isassignable` function.
+    * Support more JSON-like types:
+        * dict-like types
+            * [ ] Mapping, Mapping[K, V] / MutableMapping, MutableMapping[K, V]
+        * list-like types
+            * [ ] Sequence, Sequence[T] / MutableSequence, MutableSequence[T]
+            * [ ] Tuple[T, ...]
     * Improve documentation:
         * [x] Document motivation for using trycast vs other alternatives.
         * –––
@@ -22,12 +27,7 @@
         * [ ] Add CI with GitHub Actions and add badge to README, pointed at master branch.
         * –––
         * [ ] Release 0.x.1 version of trycast. Upgrade Development Status to 4 - Beta.
-    * Support more JSON-like types:
-        * dict-like types
-            * [ ] Mapping, Mapping[K, V] / MutableMapping, MutableMapping[K, V]
-        * list-like types
-            * [ ] Sequence, Sequence[T] / MutableSequence, MutableSequence[T]
-            * [ ] Tuple[T, ...]
+    * [ ] Add `isassignable` function.
     * trycast: Enhance to use TypeForm
         * [ ] ▶︎ Implement TypeForm support in mypy -- https://github.com/python/mypy/issues/9773
         * [ ] Revise {trycast, isassignable} signatures to use TypeForm
