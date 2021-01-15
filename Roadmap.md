@@ -22,9 +22,12 @@
         * [ ] Add CI with GitHub Actions and add badge to README, pointed at master branch.
         * –––
         * [ ] Release 0.x.1 version of trycast. Upgrade Development Status to 4 - Beta.
-    * (?) Beef up test suite, for non-JSON-like types:
-        * [ ] Review how `complex` type-conformance is supposed to work in PEP 484. Add tests. Fix issues.
-        * [ ] Review remainder of PEP 484, looking for other edge cases to handle.
+    * Support more JSON-like types:
+        * dict-like types
+            [ ] Mapping, Mapping[K, V] / MutableMapping, MutableMapping[K, V]
+        * list-like types
+            [ ] Sequence, MutableSequence
+            [ ] Tuple[E, ...]
     * trycast: Enhance to use TypeForm
         * [ ] ▶︎ Implement TypeForm support in mypy -- https://github.com/python/mypy/issues/9773
         * [ ] Revise {trycast, isassignable} signatures to use TypeForm
@@ -38,6 +41,9 @@
         * [#] Volunteer to assist with implementation of TypeGuard in mypy, if would be helpful
         * [ ] Revise {isassignable} signature to use TypeGuard
         * [ ] Release 1.0.0 version of trycast. Upgrade Development Status to 5 - Production/Stable.
+    * (?) Beef up test suite, for certain non-JSON-like types:
+        * [ ] Review how `complex` type-conformance is supposed to work in PEP 484. Add tests. Fix issues.
+        * [ ] Review remainder of PEP 484, looking for other edge cases to handle.
 
 ## Beyond 1.0
 
