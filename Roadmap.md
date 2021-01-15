@@ -26,8 +26,8 @@
         * dict-like types
             * [ ] Mapping, Mapping[K, V] / MutableMapping, MutableMapping[K, V]
         * list-like types
-            * [ ] Sequence, MutableSequence
-            * [ ] Tuple[E, ...]
+            * [ ] Sequence, Sequence[T] / MutableSequence, MutableSequence[T]
+            * [ ] Tuple[T, ...]
     * trycast: Enhance to use TypeForm
         * [ ] ▶︎ Implement TypeForm support in mypy -- https://github.com/python/mypy/issues/9773
         * [ ] Revise {trycast, isassignable} signatures to use TypeForm
