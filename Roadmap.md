@@ -14,8 +14,9 @@
             * [x] Mapping, Mapping[K, V] / MutableMapping, MutableMapping[K, V]
         * list-like types
             * [x] Sequence, Sequence[T] / MutableSequence, MutableSequence[T]
-            * [▶︎] Tuple[T, ...]
-            * [ ] Tuple[T1], Tuple[T1, T2], ...
+            * [x] Tuple[T, ...]
+            * [x] Tuple[T1], Tuple[T1, T2], ...
+        * [ ] Release 0.x.0 version of trycast
     * Improve documentation:
         * [x] Document motivation for using trycast vs other alternatives.
         * –––
