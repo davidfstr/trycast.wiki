@@ -16,7 +16,7 @@
             * [x] Sequence, Sequence[T] / MutableSequence, MutableSequence[T]
             * [x] Tuple[T, ...]
             * [x] Tuple[T1], Tuple[T1, T2], ...
-        * [ ] Release 0.x.0 version of trycast
+        * [x] Release 0.x.0 version of trycast
     * Improve documentation:
         * [x] Document motivation for using trycast vs other alternatives.
         * –––
@@ -29,7 +29,13 @@
         * [ ] Add CI with GitHub Actions and add badge to README, pointed at master branch.
         * –––
         * [ ] Release 0.x.1 version of trycast. Upgrade Development Status to 4 - Beta.
-    * [ ] Add `isassignable` function.
+    * isassignable: Add to module's API
+        * [ ] Add `isassignable` function.
+        * [ ] Add `strict=True` option (defaulting to `True`) to both `trycast` and `isassignable`, that raises `TypeError` when asked to check against a type where an unambiguous answer cannot be provided (such as `mypy_extensions.TypedDict` and Python 3.8's `typing.TypedDict`). Maybe even deprecate the `strict=False` form.
+            * Adding this new strict option and defaulting it to True is a breaking change.
+            * This new strict behavior is necessary to allow type-narrowing from statements like `assert isassignable(x, MyTypedDict)` to be performed safely.
+        * ––
+        * [ ] Ensure mypy supports generic type-narrowing for statements like `assert isassignable(x, MyTypedDict)` (when `isassignable` is using a `TypeGuard`-ed return type).
     * trycast: Enhance to use TypeForm
         * [ ] ▶︎ Implement TypeForm support in mypy -- https://github.com/python/mypy/issues/9773
         * [ ] Revise {trycast, isassignable} signatures to use TypeForm
