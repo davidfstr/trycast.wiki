@@ -21,12 +21,13 @@
         * [x] Document motivation for using trycast vs other alternatives.
         * –––
         * [ ] Write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
+            * Or augment README with full set of documentation types: Quickstart/Tutorial, Guide, API Reference
         * [ ] Add developer documentation to README:
             * How to checkout, setup local virtualenv, and install dependencies with Poetry.
             * How to test within a virtualenv.
             * How to run tests across all supported Python versions with tox.
         * –––
-        * [ ] Add CI with GitHub Actions and add badge to README, pointed at master branch.
+        * [x] Add CI with GitHub Actions and add badge to README, pointed at master branch.
         * –––
         * [ ] Release 0.x.1 version of trycast. Upgrade Development Status to 4 - Beta.
     * isassignable: Add to module's API
@@ -37,14 +38,15 @@
         * ––
         * [ ] Ensure mypy supports generic type-narrowing for statements like `assert isassignable(x, MyTypedDict)` (when `isassignable` is using a `TypeGuard`-ed return type).
     * trycast: Enhance to use TypeForm
-        * [ ] ▶︎ Implement TypeForm support in mypy -- https://github.com/python/mypy/issues/9773
-        * [ ] Revise {trycast, isassignable} signatures to use TypeForm
-        * [ ] Release 0.y.0 version of trycast
         * Standardize TypeForm:
             * [ ] ▶︎ Draft/shepherd PEP for TypeForm so that it can move to typing module
+            * ––
             * [ ] Wait for a Python 3.x to be released with TypeForm in typing
             * [ ] Revise imports of TypeForm to pull from typing module instead of typing_extensions when possible
             * [ ] Release 0.y.1 version of trycast
+        * [ ] ▶︎ Implement TypeForm support in mypy -- https://github.com/python/mypy/issues/9773
+        * [ ] Revise {trycast, isassignable} signatures to use TypeForm
+        * [ ] Release 0.y.0 version of trycast
     * isassignable: Enhance to use TypeGuard
         * [#] Volunteer to assist with implementation of TypeGuard in mypy, if would be helpful
         * [ ] Revise {isassignable} signature to use TypeGuard
