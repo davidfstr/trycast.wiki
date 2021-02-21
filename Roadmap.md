@@ -5,6 +5,7 @@
     * Enhance compatibility:
         * [x] Support earlier Python 3.x versions back to 3.6, and 3.9
         * [x] Support Python 3.6-3.7 when typing_extensions package is not available
+        * [ ] ✨ Support Python 3.10, `from __future__ import annotations`, and extended use of ForwardRefs
     * Beef up test suite, for JSON-like types:
         * [x] Support TypedDicts that inherit from another TypedDict
         * [x] Support TypedDicts that have total=False
