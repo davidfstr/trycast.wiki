@@ -1,9 +1,14 @@
 ## The road to 1.0
 
-* [x] Reserve PyPI module name
+* [x] Upgrade Development Status to 4 - Beta.
 * In parallel:
     * Enhance compatibility:
-        * [ ] ✨ Support Python 3.10, `from __future__ import annotations`, and extended use of ForwardRefs
+        * [x] Support Python 3.10
+        * [ ] Verify that `from __future__ import annotations` (for Python 3.8+) works okay
+        * –––
+        * [ ] Find way to auto-resolve forward references (ForwardRefs) inside types
+            * Fix: `TODO: Find way to auto-resolve forward references inside Union types.`
+            * Fix: `TODO: Find way to auto-resolve forward references inside collection types.`
     * Improve documentation:
         * [ ] Write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
             * Or augment README with full set of documentation types: Quickstart/Tutorial, Guide, API Reference
@@ -11,8 +16,6 @@
             * How to checkout, setup local virtualenv, and install dependencies with Poetry.
             * How to test within a virtualenv.
             * How to run tests across all supported Python versions with tox.
-        * –––
-        * [ ] Release 0.x.1 version of trycast. Upgrade Development Status to 4 - Beta.
     * isassignable: Add to module's API
         * [ ] Add `isassignable` function.
         * [ ] Add `strict=True` option (defaulting to `True`) to both `trycast` and `isassignable`, that raises `TypeError` when asked to check against a type where an unambiguous answer cannot be provided (such as `mypy_extensions.TypedDict` and Python 3.8's `typing.TypedDict`). Maybe even deprecate the `strict=False` form.
