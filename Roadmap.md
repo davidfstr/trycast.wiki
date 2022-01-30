@@ -3,32 +3,14 @@
 * [x] Reserve PyPI module name
 * In parallel:
     * Enhance compatibility:
-        * [x] Support earlier Python 3.x versions back to 3.6, and 3.9
-        * [x] Support Python 3.6-3.7 when typing_extensions package is not available
         * [ ] ✨ Support Python 3.10, `from __future__ import annotations`, and extended use of ForwardRefs
-    * Beef up test suite, for JSON-like types:
-        * [x] Support TypedDicts that inherit from another TypedDict
-        * [x] Support TypedDicts that have total=False
-        * [x] Release 0.x.0 version of trycast
-    * Support more JSON-like types:
-        * dict-like types
-            * [x] Mapping, Mapping[K, V] / MutableMapping, MutableMapping[K, V]
-        * list-like types
-            * [x] Sequence, Sequence[T] / MutableSequence, MutableSequence[T]
-            * [x] Tuple[T, ...]
-            * [x] Tuple[T1], Tuple[T1, T2], ...
-        * [x] Release 0.x.0 version of trycast
     * Improve documentation:
-        * [x] Document motivation for using trycast vs other alternatives.
-        * –––
         * [ ] Write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
             * Or augment README with full set of documentation types: Quickstart/Tutorial, Guide, API Reference
         * [ ] Add developer documentation to README:
             * How to checkout, setup local virtualenv, and install dependencies with Poetry.
             * How to test within a virtualenv.
             * How to run tests across all supported Python versions with tox.
-        * –––
-        * [x] Add CI with GitHub Actions and add badge to README, pointed at master branch.
         * –––
         * [ ] Release 0.x.1 version of trycast. Upgrade Development Status to 4 - Beta.
     * isassignable: Add to module's API
@@ -49,7 +31,6 @@
         * [ ] Revise {trycast, isassignable} signatures to use TypeForm
         * [ ] Release 0.y.0 version of trycast
     * isassignable: Enhance to use TypeGuard
-        * [#] Volunteer to assist with implementation of TypeGuard in mypy, if would be helpful
         * [ ] Revise {isassignable} signature to use TypeGuard
         * [ ] Release 1.0.0 version of trycast. Upgrade Development Status to 5 - Production/Stable.
     * (?) Beef up test suite, for certain non-JSON-like types:
