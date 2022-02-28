@@ -4,7 +4,7 @@
 * In parallel:
     * Enhance compatibility:
         * [x] Support Python 3.10
-        * [ ] Verify that `from __future__ import annotations` (for Python 3.8+) works okay
+        * [x] Verify that `from __future__ import annotations` (for Python 3.8+) works okay
         * –––
         * [ ] Find way to auto-resolve forward references (ForwardRefs) inside types
             * Fix: `TODO: Find way to auto-resolve forward references inside Union types.`
