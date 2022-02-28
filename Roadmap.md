@@ -11,7 +11,8 @@
         * [ ] Ensure mypy supports generic type-narrowing for statements like `assert isassignable(x, MyTypedDict)` (when `isassignable` is using a `TypeGuard`-ed return type).
     * isassignable: Enhance to use TypeGuard
         * [ ] Revise {isassignable} signature to use TypeGuard
-        * [ ] Release 1.0.0 version of trycast. Upgrade Development Status to 5 - Production/Stable.
+    * [ ] Release 0.5.0 version of trycast.
+    * –––
     * Enhance compatibility:
         * [x] Support Python 3.10
         * [x] Verify that `from __future__ import annotations` (for Python 3.8+) works okay
@@ -19,6 +20,11 @@
         * [ ] Find way to auto-resolve forward references (ForwardRefs) inside types
             * Fix: `TODO: Find way to auto-resolve forward references inside Union types.`
             * Fix: `TODO: Find way to auto-resolve forward references inside collection types.`
+    * (?) Beef up test suite further, for certain non-JSON-like types:
+        * [ ] Review how `complex` type-conformance is supposed to work in PEP 484. Add tests. Fix issues.
+        * [ ] Review remainder of PEP 484, looking for other edge cases to handle.
+    * [ ] Release 0.6.0 version of trycast.
+    * –––
     * Improve documentation:
         * [ ] Write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
             * Or augment README with full set of documentation types: Quickstart/Tutorial, Guide, API Reference
@@ -26,6 +32,8 @@
             * How to checkout, setup local virtualenv, and install dependencies with Poetry.
             * How to test within a virtualenv.
             * How to run tests across all supported Python versions with tox.
+    * [ ] Release 1.0.0 version of trycast. Upgrade Development Status to 5 - Production/Stable.
+    * –––
     * trycast: Enhance to use TypeForm
         * Standardize TypeForm:
             * [ ] ▶︎ Draft/shepherd PEP for TypeForm so that it can move to typing module
@@ -36,9 +44,7 @@
         * [ ] ▶︎ Implement TypeForm support in mypy -- https://github.com/python/mypy/issues/9773
         * [ ] Revise {trycast, isassignable} signatures to use TypeForm
         * [ ] Release 0.y.0 version of trycast
-    * (?) Beef up test suite, for certain non-JSON-like types:
-        * [ ] Review how `complex` type-conformance is supposed to work in PEP 484. Add tests. Fix issues.
-        * [ ] Review remainder of PEP 484, looking for other edge cases to handle.
+    * [ ] Release 1.1.0 version of trycast.
 
 ## Beyond 1.0
 
