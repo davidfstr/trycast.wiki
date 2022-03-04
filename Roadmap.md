@@ -3,14 +3,14 @@
 * [x] Upgrade Development Status to 4 - Beta.
 * In parallel:
     * **isassignable: Add to module's API** (👈 **was promised in PyCon Typing Summit 2021**)
-        * [ ] Add `isassignable` function.
+        * [x] Add `isassignable` function.
         * [ ] Add `strict=True` option (defaulting to `True`) to both `trycast` and `isassignable`, that raises `TypeError` when asked to check against a type where an unambiguous answer cannot be provided (such as `mypy_extensions.TypedDict` and Python 3.8's `typing.TypedDict`). Maybe even deprecate the `strict=False` form.
             * Adding this new strict option and defaulting it to True is a breaking change.
             * This new strict behavior is necessary to allow type-narrowing from statements like `assert isassignable(x, MyTypedDict)` to be performed safely.
         * ––
-        * [ ] Ensure mypy supports generic type-narrowing for statements like `assert isassignable(x, MyTypedDict)` (when `isassignable` is using a `TypeGuard`-ed return type).
+        * [x] Ensure mypy supports generic type-narrowing for statements like `assert isassignable(x, MyTypedDict)` (when `isassignable` is using a `TypeGuard`-ed return type).
     * isassignable: Enhance to use TypeGuard
-        * [ ] Revise {isassignable} signature to use TypeGuard
+        * [x] Revise {isassignable} signature to use TypeGuard
     * [ ] Release 0.5.0 version of trycast.
     * –––
     * Enhance compatibility:
