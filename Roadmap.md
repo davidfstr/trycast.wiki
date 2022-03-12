@@ -6,6 +6,7 @@
             * Fix: `TODO: Find way to auto-resolve forward references inside Union types.`
             * Fix: `TODO: Find way to auto-resolve forward references inside collection types.`
         * [ ] Add more typecheckers to CI, especially Pylance (from VS Code)
+    * [ ] Define `__all__` to disallow intended leakage of names if a star-import of trycast is made
     * [ ] Release 0.6.0 version of trycast.
     * –––
     * Improve documentation:
