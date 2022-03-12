@@ -2,7 +2,7 @@
 
 * In parallel:
     * Enhance compatibility:
-        * [ ] Find way to auto-resolve forward references (ForwardRefs) inside types
+        * [x] Find way to auto-resolve forward references (ForwardRefs) inside types
             * Fix: `TODO: Find way to auto-resolve forward references inside Union types.`
             * Fix: `TODO: Find way to auto-resolve forward references inside collection types.`
         * [ ] Add more typecheckers to CI, especially Pylance (from VS Code)
