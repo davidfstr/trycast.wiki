@@ -5,10 +5,11 @@
         * [x] Find way to auto-resolve forward references (ForwardRefs) inside types
             * Fix: `TODO: Find way to auto-resolve forward references inside Union types.`
             * Fix: `TODO: Find way to auto-resolve forward references inside collection types.`
-        * [ ] Add more typecheckers to CI, especially Pylance (from VS Code)
-    * [ ] Define `__all__` to disallow intended leakage of names if a star-import of trycast is made
+    * [ ] Define `__all__` to disallow unintended leakage of names if a star-import of trycast is made
     * [ ] Release 0.6.0 version of trycast.
     * –––
+    * Enhance compatibility:
+        * [ ] Add more typecheckers to CI, especially Pylance (from VS Code)
     * Improve documentation:
         * [ ] Extend README with full set of documentation types: Quickstart/Tutorial, Guide, API Reference
             * Or write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
