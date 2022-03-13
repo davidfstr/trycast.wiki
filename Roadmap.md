@@ -2,17 +2,9 @@
 
 * In parallel:
     * Enhance compatibility:
-        * [x] Find way to auto-resolve forward references (ForwardRefs) inside types
-            * Fix: `TODO: Find way to auto-resolve forward references inside Union types.`
-            * Fix: `TODO: Find way to auto-resolve forward references inside collection types.`
-    * [ ] Release 0.6.0 version of trycast.
-    * –––
-    * Enhance compatibility:
         * [ ] Add more typecheckers to CI, especially Pylance (from VS Code)
     * [ ] trycast: Make strict=True the default. **(Breaking change)**
     * [ ] Define `__all__` to disallow unintended leakage of names if a star-import of trycast is made
-    * [ ] Release 0.7.0 version of trycast.
-    * –––
     * Improve documentation:
         * [ ] Extend README with full set of documentation types: Quickstart/Tutorial, Guide, API Reference
             * Or write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
@@ -20,10 +12,13 @@
             * How to checkout, setup local virtualenv, and install dependencies with Poetry.
             * How to test within a virtualenv.
             * How to run tests across all supported Python versions with tox.
+    * [ ] Upgrade Development Status to 5 - Production/Stable.
+    * [ ] Release 0.7.0 version of trycast.
+    * –––
     * (?) Beef up test suite further, for certain non-JSON-like types:
         * [ ] Review how `complex` type-conformance is supposed to work in PEP 484. Add tests. Fix issues.
         * [ ] Review remainder of PEP 484, looking for other edge cases to handle.
-    * [ ] Release 1.0.0 version of trycast. Upgrade Development Status to 5 - Production/Stable.
+    * [ ] Release 1.0.0 version of trycast.
     * –––
     * trycast: Enhance to use TypeForm
         * Standardize TypeForm:
