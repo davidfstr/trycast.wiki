@@ -29,7 +29,6 @@
             * [ ] Release 0.y.1 version of trycast
         * [ ] ▶︎ Implement TypeForm support in mypy -- https://github.com/python/mypy/issues/9773
         * [ ] Revise {trycast, isassignable} signatures to use TypeForm
-        * [ ] Release 0.y.0 version of trycast
     * [ ] Release 1.1.0 version of trycast.
 
 ## Beyond 1.0
