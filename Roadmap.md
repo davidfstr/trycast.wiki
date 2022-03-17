@@ -43,13 +43,13 @@
         * Callable[..., ReturnType] -- How should this be handled?
     * [ ] TypeVar
     * [ ] User-defined generic types -- 💥 Do we need to add the ability to register custom matchers for user-defined generic types?
-    * [ ] Any -- Matches everything
+    * [x] Any -- Matches everything
     * [ ] [Nominal vs structural subtyping](https://docs.python.org/3/library/typing.html#nominal-vs-structural-subtyping): Sized, Iterable
     * [Special typing primitives](https://docs.python.org/3/library/typing.html#special-typing-primitives)
-        * [ ] typing.Tuple
+        * [x] typing.Tuple
             * Tuple[T1, T2]
             * Tuple[int, ...]
-        * [ ] typing.NoReturn -- Never matches any provided value.
+        * [x] typing.NoReturn -- Never matches any provided value.
         * ... (many more)
     * [Generic concrete collections](https://docs.python.org/3/library/typing.html#generic-concrete-collections)
         * [x] typing.Dict
@@ -58,7 +58,7 @@
         * [ ] typing.FrozenSet
         * ... (many more)
     * [Abstract Base Classes](https://docs.python.org/3/library/typing.html#abstract-base-classes)
-        * [ ] typing.Mapping
+        * [x] typing.Mapping
         * [ ] typing.Iterable
         * [ ] typing.Iterator
         * [ ] typing.Generator
