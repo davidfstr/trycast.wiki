@@ -2,7 +2,7 @@
 
 * In parallel:
     * Enhance compatibility:
-        * [ ] Add more typecheckers to CI, especially Pylance (from VS Code)
+        * [x] Add more typecheckers to CI, especially Pylance (from VS Code)
     * [ ] trycast: Make strict=True the default. **(Breaking change)**
     * [ ] Define `__all__` to disallow unintended leakage of names if a star-import of trycast is made
     * Improve documentation:
