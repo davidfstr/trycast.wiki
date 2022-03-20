@@ -5,7 +5,7 @@
         * Add more typecheckers to CI:
             * [x] mypy (reference typechecker implementation)
             * [x] pyright/pylance (enables use in VS Code and at Microsoft)
-            * [ ] pyre (enables use at Instagram [a very large Python installation] and at Facebook/Meta)
+            * [x] pyre (enables use at Instagram [a very large Python installation] and at Facebook/Meta)
             * [ ] pytype (enables use at Google)
     * [ ] trycast: Make strict=True the default. **(Breaking change)**
     * [ ] Define `__all__` to disallow unintended leakage of names if a star-import of trycast is made
