@@ -8,6 +8,7 @@
             * [x] pyre (enables use at Instagram [a very large Python installation] and at Facebook/Meta)
             * [x] pytype (enables use at Google)
     * [ ] trycast: Make strict=True the default. **(Breaking change)**
+        * [ ] Test how painful the migration is, by trying it with tsk-website
     * [ ] Define `__all__` to disallow unintended leakage of names if a star-import of trycast is made
     * [ ] Upgrade Development Status to 5 - Production/Stable.
     * [ ] Release 0.7.0 version of trycast.
