@@ -9,6 +9,9 @@
             * [x] pytype (enables use at Google)
     * [ ] trycast: Make strict=True the default. **(Breaking change)**
     * [ ] Define `__all__` to disallow unintended leakage of names if a star-import of trycast is made
+    * [ ] Upgrade Development Status to 5 - Production/Stable.
+    * [ ] Release 0.7.0 version of trycast.
+    * –––
     * Improve documentation:
         * [ ] Extend README with full set of documentation types: Quickstart/Tutorial, Guide, API Reference
             * Or write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
@@ -16,9 +19,16 @@
             * How to checkout, setup local virtualenv, and install dependencies with Poetry.
             * How to test within a virtualenv.
             * How to run tests across all supported Python versions with tox.
-    * [ ] Upgrade Development Status to 5 - Production/Stable.
-    * [ ] Release 0.7.0 version of trycast.
-    * –––
+    * Support common non-JSON types:
+        * [ ] typing.Set
+        * [ ] typing.FrozenSet
+        * –––
+        * [ ] typing.Iterable
+        * [ ] typing.Iterator
+        * [ ] typing.Generator
+        * [ ] typing.ContextManager
+        * –––
+        * [ ] Callable - careful; many cases here
     * (?) Beef up test suite further, for certain non-JSON-like types:
         * [ ] Review how `complex` type-conformance is supposed to work in PEP 484. Add tests. Fix issues.
         * [ ] Review remainder of PEP 484, looking for other edge cases to handle.
