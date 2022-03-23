@@ -12,6 +12,8 @@
     * [ ] Upgrade Development Status to 5 - Production/Stable.
     * [ ] Release 0.7.0 version of trycast.
     * –––
+    * [ ] Add code coverage checking (triggered manually at least)
+    * [ ] Add new tests to increase coverage of trycast.py to 100% (when unioning coverage across all Python versions)
     * Improve documentation:
         * [ ] Extend README with full set of documentation types: Quickstart/Tutorial, Guide, API Reference
             * Or write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
