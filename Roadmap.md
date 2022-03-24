@@ -10,7 +10,7 @@
     * Finalize initial API:
         * [x] trycast: Make strict=True the default. **(Breaking change)**
             * [x] Add special test coverage for strict=False, since it is now the exception
-            * [ ] Test how painful the migration is, by trying it with tsk-website
+            * [x] Test how painful the migration is, by trying it with tsk-website
         * [ ] Define `__all__` to disallow unintended leakage of names if a star-import of trycast is made
     * [ ] Upgrade Development Status to 5 - Production/Stable.
     * [ ] Release 0.7.0 version of trycast.
