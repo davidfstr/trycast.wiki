@@ -12,11 +12,14 @@
             * [x] Add special test coverage for strict=False, since it is now the exception
             * [x] Test how painful the migration is, by trying it with tsk-website
         * [x] Define `__all__` to disallow unintended leakage of names if a star-import of trycast is made
-    * [ ] Upgrade Development Status to 5 - Production/Stable.
-    * [ ] Release 0.7.0 version of trycast.
+    * [x] Release 0.7.0 version of trycast.
     * –––
-    * [ ] Add code coverage checking (triggered manually at least)
-    * [ ] Add new tests to increase coverage of trycast.py to 100% (when unioning coverage across all Python versions)
+    * [x] Upgrade Development Status to 5 - Production/Stable.
+    * [x] Add code coverage checking (triggered manually at least)
+    * [x] Increase coverage of trycast.py to approach 100%
+      (when [unioning coverage across all Python versions](https://stackoverflow.com/a/34684792/604063))
+    * [ ] Release 0.7.1 version of trycast.
+    * –––
     * Improve documentation:
         * [ ] Extend README with full set of documentation types: Quickstart/Tutorial, Guide, API Reference
             * Or write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
