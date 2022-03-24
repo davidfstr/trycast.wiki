@@ -8,8 +8,8 @@
             * [x] pyre (enables use at Instagram [a very large Python installation] and at Facebook/Meta)
             * [x] pytype (enables use at Google)
     * Finalize initial API:
-        * [ ] trycast: Make strict=True the default. **(Breaking change)**
-            * [ ] Add special test coverage for strict=False, since it is now the exception
+        * [x] trycast: Make strict=True the default. **(Breaking change)**
+            * [x] Add special test coverage for strict=False, since it is now the exception
             * [ ] Test how painful the migration is, by trying it with tsk-website
         * [ ] Define `__all__` to disallow unintended leakage of names if a star-import of trycast is made
     * [ ] Upgrade Development Status to 5 - Production/Stable.
