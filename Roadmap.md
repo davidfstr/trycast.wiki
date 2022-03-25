@@ -18,7 +18,7 @@
     * [x] Add code coverage checking (triggered manually at least)
     * [x] Increase coverage of trycast.py to approach 100%
       (when [unioning coverage across all Python versions](https://stackoverflow.com/a/34684792/604063))
-    * [ ] Release 0.7.1 version of trycast.
+    * [x] Release 0.7.1 version of trycast.
     * –––
     * Improve documentation:
         * [ ] Extend README with full set of documentation types: Quickstart/Tutorial, Guide, API Reference
@@ -26,8 +26,8 @@
         * [ ] Add developer documentation to README:
             * How to checkout, setup local virtualenv, and install dependencies with Poetry.
             * How to test within a virtualenv.
-            * How to run tests across all supported Python versions with tox.
-    * Support common non-JSON types:
+            * How to run tests across all supported Python versions with tox. (`make testall`)
+    * Support *common* non-JSON types:
         * [ ] typing.Set
         * [ ] typing.FrozenSet
         * –––
