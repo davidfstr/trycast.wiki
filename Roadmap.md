@@ -8,7 +8,7 @@
             * How to checkout, setup local virtualenv, and install dependencies with Poetry.
             * How to test within a virtualenv.
             * How to run tests across all supported Python versions with tox. (`make testall`)
-    * Add support for *common* non-JSON types:
+    * Add support for additional *common* non-JSON types:
         * [ ] typing.Set
         * [ ] typing.FrozenSet
         * –––
