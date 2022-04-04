@@ -18,6 +18,8 @@
         * [ ] typing.ContextManager
         * –––
         * [ ] Callable - careful; many cases here
+        * –––
+        * ⎋ Consider special items supported by [typeguard](https://typeguard.readthedocs.io/en/latest/userguide.html#supported-typing-types)
     * Extend tests for certain non-JSON-like types to be even more careful, to ensure their checking is spec-conformant:
         * [ ] Review how `complex` type-conformance is supposed to work in PEP 484. Add tests. Fix issues.
         * [ ] Review remainder of PEP 484, looking for other edge cases to handle.
