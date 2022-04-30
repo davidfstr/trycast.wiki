@@ -1,30 +1,31 @@
 ## The road to 1.0
 
-* In serial:
-    * Improve documentation:
-        * [ ] Extend README with full set of documentation types: Quickstart/Tutorial, Guide, API Reference
-            * Or write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
-        * [ ] Add developer documentation to README:
-            * How to checkout, setup local virtualenv, and install dependencies with Poetry.
-            * How to test within a virtualenv.
-            * How to run tests across all supported Python versions with tox. (`make testall`)
-    * Add support for additional *common* non-JSON types:
-        * [ ] typing.Set
-        * [ ] typing.FrozenSet
-        * –––
-        * [ ] typing.Iterable
-        * [ ] typing.Iterator
-        * [ ] typing.Generator
-        * [ ] typing.ContextManager
-        * –––
-        * [ ] Callable - careful; many cases here
-        * –––
-        * ⎋ Consider special items supported by [typeguard](https://typeguard.readthedocs.io/en/latest/userguide.html#supported-typing-types)
-    * Extend tests for certain non-JSON-like types to be even more careful, to ensure their checking is spec-conformant:
-        * [ ] Review how `complex` type-conformance is supposed to work in PEP 484. Add tests. Fix issues.
-        * [ ] Review remainder of PEP 484, looking for other edge cases to handle.
-    * [ ] Release 1.0.0 version of trycast.
+* Improve documentation:
+    * [x] Extend README with full set of documentation types: Quickstart/Tutorial, Guide, API Reference
+        * Or write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
+    * [ ] Add developer documentation to README:
+        * How to checkout, setup local virtualenv, and install dependencies with Poetry.
+        * How to test within a virtualenv.
+        * How to run tests across all supported Python versions with tox. (`make testall`)
+* Extend tests for certain non-JSON-like types to be even more careful, to ensure their checking is spec-conformant:
+    * [ ] Review how `complex` type-conformance is supposed to work in PEP 484. Add tests. Fix issues.
+    * [ ] Review remainder of PEP 484, looking for other edge cases to handle.
+* [ ] Release 1.0.0 version of trycast.
+
+Maybe also:
+
+* (?) Add support for additional *common* non-JSON types:
+    * [ ] typing.Set
+    * [ ] typing.FrozenSet
     * –––
+    * [ ] typing.Iterable
+    * [ ] typing.Iterator
+    * [ ] typing.Generator
+    * [ ] typing.ContextManager
+    * –––
+    * [ ] Callable - careful; many cases here
+    * –––
+    * ⎋ Consider special items supported by [typeguard](https://typeguard.readthedocs.io/en/latest/userguide.html#supported-typing-types)
 
 ## Beyond 1.0
 
