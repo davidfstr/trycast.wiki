@@ -8,8 +8,20 @@
         * How to test within a virtualenv.
         * How to run tests across all supported Python versions with tox. (`make testall`)
 * Extend tests for certain non-JSON-like types to be even more careful, to ensure their checking is spec-conformant:
-    * [ ] Review how `complex` type-conformance is supposed to work in PEP 484. Add tests. Fix issues.
-    * [ ] Review remainder of PEP 484, looking for other edge cases to handle.
+    * [x] Review remainder of PEP 484, looking for other edge cases to handle.
+    * –––
+    * [ ] complex: Fix issues:
+        * > for [...] type complex, arguments of type float or int are acceptable.
+    * [ ] NewType: Recognize, and raise NotImplementedError.
+    * [ ] Callable (bare): Recognize.
+    * [ ] Callable[...] (generic): Recognize, and raise NotImplementedError.
+    * [ ] Unions plus Enum: Recognize.
+        * See §"Support for singleton types in unions" in PEP 484
+    * [ ] TypeVar: Recognize, and raise NotImplementedError.
+    * –––
+    * User-defined generic types:
+        * [ ] See whether these are already recognized indirectly by isinstance. (Probably not.)
+        * [ ] Recognize, and raise NotImplementedError.
 * [ ] Release 1.0.0 version of trycast.
 
 Maybe also:
