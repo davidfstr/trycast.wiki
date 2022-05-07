@@ -3,7 +3,7 @@
 * Improve documentation:
     * [x] Extend README with full set of documentation types: Quickstart/Tutorial, Guide, API Reference
         * Or write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
-    * [ ] Add developer documentation to README:
+    * [x] Add developer documentation to README:
         * How to checkout, setup local virtualenv, and install dependencies with Poetry.
         * How to test within a virtualenv.
         * How to run tests across all supported Python versions with tox. (`make testall`)
