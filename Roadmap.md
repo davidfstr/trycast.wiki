@@ -13,8 +13,8 @@
     * [x] complex: Fix issues:
         * > for [...] type complex, arguments of type float or int are acceptable.
     * [x] NewType: Recognize, and raise NotImplementedError.
-    * [ ] Callable (bare): Recognize.
-    * [ ] Callable[...] (generic): Recognize, and raise NotImplementedError.
+    * [x] Callable (bare): Recognize.
+    * [x] Callable[...] (generic): Recognize, and raise NotImplementedError.
     * [ ] Unions plus Enum: Recognize.
         * See §"Support for singleton types in unions" in PEP 484
     * [ ] TypeVar: Recognize, and raise NotImplementedError.
