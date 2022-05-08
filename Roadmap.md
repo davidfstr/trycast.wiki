@@ -10,7 +10,7 @@
 * Extend tests for certain non-JSON-like types to be even more careful, to ensure their checking is spec-conformant:
     * [x] Review remainder of PEP 484, looking for other edge cases to handle.
     * –––
-    * [ ] complex: Fix issues:
+    * [x] complex: Fix issues:
         * > for [...] type complex, arguments of type float or int are acceptable.
     * [ ] NewType: Recognize, and raise NotImplementedError.
     * [ ] Callable (bare): Recognize.
