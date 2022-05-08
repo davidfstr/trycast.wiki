@@ -12,7 +12,7 @@
     * –––
     * [x] complex: Fix issues:
         * > for [...] type complex, arguments of type float or int are acceptable.
-    * [ ] NewType: Recognize, and raise NotImplementedError.
+    * [x] NewType: Recognize, and raise NotImplementedError.
     * [ ] Callable (bare): Recognize.
     * [ ] Callable[...] (generic): Recognize, and raise NotImplementedError.
     * [ ] Unions plus Enum: Recognize.
