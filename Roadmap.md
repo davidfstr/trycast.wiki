@@ -41,7 +41,7 @@ Maybe also:
     * [ ] typing.Generator
     * [ ] typing.ContextManager
     * –––
-    * [ ] Callable - careful; many cases here
+    * [x] Callable - careful; many cases here
     * –––
     * ⎋ Consider special items supported by [typeguard](https://typeguard.readthedocs.io/en/latest/userguide.html#supported-typing-types)
 
