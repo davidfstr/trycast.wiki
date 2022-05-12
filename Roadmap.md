@@ -23,7 +23,7 @@
         * [ ] See whether these are already recognized indirectly by isinstance. (Probably not.)
         * [ ] Recognize, and raise NotImplementedError.
 * Fix outstanding major issues & enhancements:
-    * [ ] [Support PEP 655: Required[] and NotRequired[] in TypedDict](https://github.com/davidfstr/trycast/issues/11)
+    * [🛑] [Support PEP 655: Required[] and NotRequired[] in TypedDict](https://github.com/davidfstr/trycast/issues/11)
         * Support the final version of (Not)Required in typing.py from Python 3.11b1
     * [ ] [typing(_extensions).TypedDict: Fix to treat as open by default](https://github.com/davidfstr/trycast/issues/14)
         * [ ] Verify this behavior with existing type checkers
