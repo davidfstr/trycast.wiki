@@ -17,7 +17,7 @@
     * [x] Callable[...] (generic): Recognize, <s>and raise NotImplementedError</s>.
     * [ ] Unions plus Enum: Recognize.
         * See §"Support for singleton types in unions" in PEP 484
-    * [ ] TypeVar: Recognize, and raise NotImplementedError.
+    * [x] TypeVar: Recognize, and raise NotImplementedError.
     * –––
     * User-defined generic types:
         * [ ] See whether these are already recognized indirectly by isinstance. (Probably not.)
