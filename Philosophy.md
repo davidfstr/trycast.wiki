@@ -1,6 +1,6 @@
 The trycast module is primarily designed for **recognizing JSON-like structures** that can be described by Python's typing system. Secondarily, it can be used for **recognizing arbitrary structures** that can be described by Python's typing system.
 
-The backbone of this recognition are the `trycast()` and `isassignable()` functions which can typecheck against arbitrary type annotation objects (TypeForms) at *runtime*. These functions are intended to be:
+The backbone of this recognition is the `trycast()` and `isassignable()` function-pair which can typecheck against arbitrary type annotation objects (TypeForms) at *runtime*. These functions are intended to be:
 
 * **Consistent with typecheckers** -- Checking a value against a type T should be successful iff a type checker such as [mypy](http://mypy-lang.org/) agrees that a function taking a T parameter would accept the value as an argument. Thus, for example, both int and bool values are considered assignable to float because mypy (and [PEP 484](https://peps.python.org/pep-0484/)) say it should be, even though isinstance() disagrees.
 
