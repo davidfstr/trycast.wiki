@@ -20,8 +20,8 @@
     * [x] TypeVar: Recognize, and raise NotImplementedError.
     * –––
     * User-defined generic types:
-        * [ ] See whether these are already recognized indirectly by isinstance. (Probably not.)
-        * [ ] Recognize, and raise NotImplementedError.
+        * [x] See whether these are already recognized indirectly by isinstance. (Probably not.)
+        * [x] Recognize, and raise NotImplementedError.
 * Fix outstanding major issues & enhancements:
     * [🛑] [Support PEP 655: Required[] and NotRequired[] in TypedDict](https://github.com/davidfstr/trycast/issues/11)
         * Support the final version of (Not)Required in typing.py from Python 3.11b1
