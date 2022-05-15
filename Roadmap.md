@@ -7,6 +7,7 @@
         * How to checkout, setup local virtualenv, and install dependencies with Poetry.
         * How to test within a virtualenv.
         * How to run tests across all supported Python versions with tox. (`make testall`)
+    * [ ] Link to [[Philosophy]] from README in a prominent position.
 * Extend tests for certain non-JSON-like types to be even more careful, to ensure their checking is spec-conformant:
     * [x] Review remainder of PEP 484, looking for other edge cases to handle.
     * –––
