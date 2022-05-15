@@ -60,31 +60,17 @@ Maybe also:
 * [ ] Release 1.1.0 version of trycast.
 * –––
 * (?) Recognize other types and special forms, beyond just the JSON-related ones:
-    * [x] Type aliases
-    * [ ] NewType -- 💥 The related type information is erased at runtime.
-        * Should it match the underlying type? Should it raise an exception?
-    * [ ] Callable -- 💥 The type information related to the generic parameters may not be available at runtime, for an function value whose parameter and return types aren't annotated.
-        * Callable
-        * Callable[[Arg1Type, Arg2Type], ReturnType] -- How should this be handled?
-        * Callable[..., ReturnType] -- How should this be handled?
+    * [ ] User-defined generic types
+        * Typeguard supports these types by allowing users to [write custom matchers as a plugin](https://typeguard.readthedocs.io/en/latest/extending.html)
     * [ ] TypeVar
-    * [ ] User-defined generic types -- 💥 Do we need to add the ability to register custom matchers for user-defined generic types?
-    * [x] Any -- Matches everything
     * [ ] [Nominal vs structural subtyping](https://docs.python.org/3/library/typing.html#nominal-vs-structural-subtyping): Sized, Iterable
     * [Special typing primitives](https://docs.python.org/3/library/typing.html#special-typing-primitives)
-        * [x] typing.Tuple
-            * Tuple[T1, T2]
-            * Tuple[int, ...]
-        * [x] typing.NoReturn -- Never matches any provided value.
         * ... (many more)
     * [Generic concrete collections](https://docs.python.org/3/library/typing.html#generic-concrete-collections)
-        * [x] typing.Dict
-        * [x] typing.List
         * [ ] typing.Set
         * [ ] typing.FrozenSet
         * ... (many more)
     * [Abstract Base Classes](https://docs.python.org/3/library/typing.html#abstract-base-classes)
-        * [x] typing.Mapping
         * [ ] typing.Iterable
         * [ ] typing.Iterator
         * [ ] typing.Generator
