@@ -11,3 +11,32 @@ The backbone of this recognition are the `trycast()` and `isassignable()` functi
 * **Decidable** -- If you call `trycast(T, value)` for some *fixed* T, it will either (1) always return `True` or `False` when given a `value`, or (2) always raise an exception (like `TypeNotSupportedException`).
 
 * **Standardizable** -- Function names use "squishedcase" to align with similar functions in Python's standard library such as `isinstance`, `issubclass`, and `cast`. Following such a convention allows trycast to potentially be integrated into the official [`typing`](https://docs.python.org/3.10/library/typing.html) module at a later date without looking out-of-place.
+
+* **Statically narrowing**
+    * If `isassignable(value, T)` returns True than a typechecker should be able to automatically narrow the type of value to T. For example:
+
+      ```python
+      from typing import assert_type  # Python 3.11
+      
+      def parse(x: object):
+          if isassignable(x, str):
+              assert_type(x, str)  # type of x is narrowed to str statically
+              func_that_expects_str(x)
+          else:
+              func_that_expects_object(x)
+      ```
+
+    * The return type of `trycast(T, value)` should be recognized as `T | None` by typecheckers. For example:
+
+      ```python
+      from typing import assert_type  # Python 3.11
+      
+      def parse(x: object):
+          if (cleaned_x := trycast(str, x)) is not None:
+              assert_type(cleaned_x, str)  # type of cleaned_x is narrowed to str statically
+              func_that_expects_str(cleaned_x)
+          else:
+              func_that_expects_object(cleaned_x)
+      ```
+
+    * Achieving the preceding "static narrowing" goals requires that [TypeForm](https://dafoster.net/projects/typeform/) support be added to Python's typing system so that both trycast() and isassignable() can be type-annotated in such a way that typecheckers understand what these functions are doing.
