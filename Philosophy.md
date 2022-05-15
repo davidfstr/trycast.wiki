@@ -8,6 +8,6 @@ The backbone of this recognition are the `trycast()` and `isassignable()` functi
 
 * **Exhaustively correct** -- Checking against a collection type such as `list[str]` will actually look at _every_ element of a list value to ensure that all are `str`s. This is in contrast to libraries like [beartype](https://github.com/beartype/beartype#readme) which may probabilistically only check a single element in order to provide faster _best-effort_ checking.
 
-* **Decidable** -- If you call `trycast(T, value)` for some *fixed* T, it will either (1) always return `True` or `False` given some `value`, or (2) always raise an exception (like `TypeNotSupportedException`).
+* **Decidable** -- If you call `trycast(T, value)` for some *fixed* T, it will either (1) always return `True` or `False` when given a `value`, or (2) always raise an exception (like `TypeNotSupportedException`).
 
 * **Standardizable** -- Function names use "squishedcase" to align with similar functions in Python's standard library such as `isinstance`, `issubclass`, and `cast`. Following such a convention allows trycast to potentially be integrated into the official [`typing`](https://docs.python.org/3.10/library/typing.html) module at a later date without looking out-of-place.
