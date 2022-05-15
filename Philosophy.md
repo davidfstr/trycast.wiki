@@ -10,4 +10,4 @@ The backbone of this recognition are the `trycast()` and `isassignable()` functi
 
 * **Decidable** -- If you call `trycast(T, value)` for some *fixed* T, it will either (1) always return `True` or `False` given some `value`, or (2) always raise an exception (like `TypeNotSupportedException`).
 
-* **Standardizable** -- Function names use "squishedcase" to align with similar functions in Python's standard library such as `isinstance`, `issubclass`, and `cast`. This would potentially allow trycast to be integrated as a sub-module of the official [`typing`](https://docs.python.org/3.10/library/typing.html) module at a later date without looking out-of-place.
+* **Standardizable** -- Function names use "squishedcase" to align with similar functions in Python's standard library such as `isinstance`, `issubclass`, and `cast`. Following such a convention allows trycast to potentially be integrated into the official [`typing`](https://docs.python.org/3.10/library/typing.html) module at a later date without looking out-of-place.
