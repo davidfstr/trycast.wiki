@@ -8,6 +8,7 @@
         * How to test within a virtualenv.
         * How to run tests across all supported Python versions with tox. (`make testall`)
     * [ ] Link to [[Philosophy]] from README in a prominent position.
+    * [ ] Consider linking to Typing Summit 2022 talk that surveyed various runtime typechecking libraries.
 * Extend tests for certain non-JSON-like types to be even more careful, to ensure their checking is spec-conformant:
     * [x] Review remainder of PEP 484, looking for other edge cases to handle.
     * –––
