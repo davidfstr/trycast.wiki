@@ -4,7 +4,7 @@ The backbone of this recognition is the `trycast()` and `isassignable()` functio
 
 * **Consistent with typecheckers** -- Checking a value against a type T should be successful iff a type checker such as [mypy](http://mypy-lang.org/) agrees that a function taking a T parameter would accept the value as an argument. Thus, for example, both int and bool values are considered assignable to float because mypy (and [PEP 484](https://peps.python.org/pep-0484/)) say it should be, even though isinstance() disagrees.
 
-* **Non-coercing** -- The "cast" or "parse" operation performed by `trycast()` will always return the _original_ value upon success and not any other kind of "coerced" or "rounded" value. This is in contrast to libraries like [pydantic](https://pydantic-docs.helpmanual.io/) which may, for example, coerce a str value `"5"` to `5` when it's looking for an `int`.
+* **Non-coercing** -- The "parse" operation performed by `trycast()` will always return the _original_ value upon success and not any other kind of "coerced" or "rounded" value. This is in contrast to libraries like [pydantic](https://pydantic-docs.helpmanual.io/) which may, for example, coerce a str value `"5"` to `5` when it's looking for an `int`.
 
 * **Exhaustively correct** -- Checking against a collection type such as `list[str]` will actually look at _every_ element of a list value to ensure that all are `str`s. This is in contrast to libraries like [beartype](https://github.com/beartype/beartype#readme) which may probabilistically only check a single element in order to provide faster _best-effort_ checking.
 
