@@ -44,6 +44,7 @@ Maybe also:
     * [x] Callable - careful; many cases here
     * –––
     * ⎋ Consider special items supported by [typeguard](https://typeguard.readthedocs.io/en/latest/userguide.html#supported-typing-types)
+    * ⎋ Consider special items supported by [PEP 585 (Type Hinting Generics In Standard Collections)](https://peps.python.org/pep-0585/)
 
 ## Beyond 1.0
 
