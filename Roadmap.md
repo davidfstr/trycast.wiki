@@ -35,8 +35,8 @@
 Maybe also:
 
 * (?) Add support for additional *common* non-JSON types:
-    * [ ] typing.Set
-    * [ ] typing.FrozenSet
+    * [x] typing.Set
+    * [x] typing.FrozenSet
     * –––
     * [ ] typing.Iterable
     * [ ] typing.Iterator
