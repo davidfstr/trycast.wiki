@@ -1,29 +1,5 @@
 ## The road to 1.0
 
-* Improve documentation:
-    * [x] Extend README with full set of documentation types: Quickstart/Tutorial, Guide, API Reference
-        * Or write Sphinx documentation and post on ReadTheDocs. Link to documentation from pyproject.toml.
-    * [x] Add developer documentation to README:
-        * How to checkout, setup local virtualenv, and install dependencies with Poetry.
-        * How to test within a virtualenv.
-        * How to run tests across all supported Python versions with tox. (`make testall`)
-    * [x] Link to [[Philosophy]] from README in a prominent position.
-    * [x] Consider linking to Typing Summit 2022 talk that surveyed various runtime typechecking libraries.
-* Extend tests for certain non-JSON-like types to be even more careful, to ensure their checking is spec-conformant:
-    * [x] Review remainder of PEP 484, looking for other edge cases to handle.
-    * –––
-    * [x] complex: Fix issues:
-        * > for [...] type complex, arguments of type float or int are acceptable.
-    * [x] NewType: Recognize, and raise NotImplementedError.
-    * [x] Callable (bare): Recognize.
-    * [x] Callable[...] (generic): Recognize, <s>and raise NotImplementedError</s>.
-    * [x] Unions plus Enum: Recognize.
-        * See §"Support for singleton types in unions" in PEP 484
-    * [x] TypeVar: Recognize, and raise NotImplementedError.
-    * –––
-    * User-defined generic types:
-        * [x] See whether these are already recognized indirectly by isinstance. (Probably not.)
-        * [x] Recognize, and raise NotImplementedError.
 * Fix outstanding major issues & enhancements:
     * [🛑] [Support PEP 655: Required[] and NotRequired[] in TypedDict](https://github.com/davidfstr/trycast/issues/11)
         * Support the final version of (Not)Required in typing.py from Python 3.11b1
