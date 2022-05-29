@@ -1,12 +1,11 @@
 ## The road to 1.0
 
-* Fix outstanding major issues & enhancements:
+* Fix outstanding major issues & enhancements in the [v1.0 milestone](https://github.com/davidfstr/trycast/milestone/1):
     * [🛑] [Support PEP 655: Required[] and NotRequired[] in TypedDict](https://github.com/davidfstr/trycast/issues/11)
         * Support the final version of (Not)Required in typing.py from Python 3.11b1
     * [ ] [typing(_extensions).TypedDict: Fix to treat as open by default](https://github.com/davidfstr/trycast/issues/14)
         * [ ] Verify this behavior with existing type checkers
         * [ ] Implement the fix
-    * [ ] Any other lingering issues in the [v1.0 milestone](https://github.com/davidfstr/trycast/milestone/1)
 * [ ] Release 1.0.0 version of trycast.
 
 ## Beyond 1.0
@@ -20,6 +19,8 @@
         * [ ] Release 0.y.1 version of trycast
     * [ ] ▶︎ Implement TypeForm support in mypy -- https://github.com/python/mypy/issues/9773
     * [ ] Revise {trycast, isassignable} signatures to use TypeForm
+* Fix outstanding major issues & enhancements in the [v1.1 milestone](https://github.com/davidfstr/trycast/milestone/2):
+    * [ ] [checkcast: Add API to provide information as to why a type is not "assignable"](https://github.com/davidfstr/trycast/issues/16)
 * Improve documentation:
     * [ ] Automate computation of code coverage % across all supported Python versions. Advertise in README prominently.
 * [ ] Release 1.1.0 version of trycast.
