@@ -6,6 +6,7 @@
     * [ ] [typing(_extensions).TypedDict: Fix to treat as open by default](https://github.com/davidfstr/trycast/issues/14)
         * [ ] Verify this behavior with existing type checkers
         * [ ] Implement the fix
+    * [ ] Any other lingering issues in the [v1.0 milestone](https://github.com/davidfstr/trycast/milestone/1)
 * [ ] Release 1.0.0 version of trycast.
 
 ## Beyond 1.0
