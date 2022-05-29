@@ -32,20 +32,6 @@
         * [ ] Implement the fix
 * [ ] Release 1.0.0 version of trycast.
 
-Maybe also:
-
-* (?) Add support for additional *common* non-JSON types:
-    * [x] typing.Set
-    * [x] typing.FrozenSet
-    * –––
-    * [ ] typing.Iterable
-    * [ ] typing.Iterator
-    * [ ] typing.Generator
-    * [ ] typing.ContextManager
-    * –––
-    * ⎋ Consider special items supported by [typeguard](https://typeguard.readthedocs.io/en/latest/userguide.html#supported-typing-types)
-    * ⎋ Consider special items supported by [PEP 585 (Type Hinting Generics In Standard Collections)](https://peps.python.org/pep-0585/)
-
 ## Beyond 1.0
 
 * trycast: Enhance to use TypeForm
@@ -61,6 +47,14 @@ Maybe also:
     * [ ] Automate computation of code coverage % across all supported Python versions. Advertise in README prominently.
 * [ ] Release 1.1.0 version of trycast.
 * –––
+* (?) Add support for additional *common* non-JSON types:
+    * [ ] typing.Iterable
+    * [ ] typing.Iterator
+    * [ ] typing.Generator
+    * [ ] typing.ContextManager
+    * –––
+    * ⎋ Consider special items supported by [typeguard](https://typeguard.readthedocs.io/en/latest/userguide.html#supported-typing-types)
+    * ⎋ Consider special items supported by [PEP 585 (Type Hinting Generics In Standard Collections)](https://peps.python.org/pep-0585/)
 * (?) Recognize other types and special forms, beyond just the JSON-related ones:
     * [ ] User-defined generic types
         * Typeguard supports these types by allowing users to [write custom matchers as a plugin](https://typeguard.readthedocs.io/en/latest/extending.html)
