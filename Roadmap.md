@@ -57,6 +57,8 @@ Maybe also:
         * [ ] Release 0.y.1 version of trycast
     * [ ] ▶︎ Implement TypeForm support in mypy -- https://github.com/python/mypy/issues/9773
     * [ ] Revise {trycast, isassignable} signatures to use TypeForm
+* Improve documentation:
+    * [ ] Automate computation of code coverage % across all supported Python versions. Advertise in README prominently.
 * [ ] Release 1.1.0 version of trycast.
 * –––
 * (?) Recognize other types and special forms, beyond just the JSON-related ones:
