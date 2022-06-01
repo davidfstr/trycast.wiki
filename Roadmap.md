@@ -1,7 +1,7 @@
 ## The road to 1.0
 
 * Fix outstanding major issues & enhancements in the [v1.0 milestone](https://github.com/davidfstr/trycast/milestone/1):
-    * [🛑] [Support PEP 655: Required[] and NotRequired[] in TypedDict](https://github.com/davidfstr/trycast/issues/11)
+    * [x] [Support PEP 655: Required[] and NotRequired[] in TypedDict](https://github.com/davidfstr/trycast/issues/11)
         * Support the final version of (Not)Required in typing.py from Python 3.11b1
     * [ ] [typing(_extensions).TypedDict: Fix to treat as open by default](https://github.com/davidfstr/trycast/issues/14)
         * [ ] Verify this behavior with existing type checkers
