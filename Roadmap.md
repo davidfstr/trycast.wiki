@@ -1,6 +1,6 @@
 ## Beyond 1.0
 
-* trycast: Enhance to use TypeForm
+* trycast: Enhance to use TypeForm (to satisfy the §"Statically narrowing" goal mentioned in trycast's [[Philosophy]])
     * Standardize TypeForm:
         * [ ] ▶︎ Draft/shepherd PEP for TypeForm so that it can move to typing module
         * ––
