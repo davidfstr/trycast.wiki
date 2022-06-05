@@ -12,7 +12,13 @@
 * Fix outstanding major issues & enhancements in the [v1.1 milestone](https://github.com/davidfstr/trycast/milestone/2):
     * [ ] [checkcast: Add API to provide information as to why a type is not "assignable"](https://github.com/davidfstr/trycast/issues/16)
 * Improve documentation:
-    * [ ] Automate computation of code coverage % across all supported Python versions. Advertise in README prominently.
+    * [ ] Automate computation of code coverage % across all supported Python versions. Advertise in README prominently. Resources:
+        * [Python Code Coverage Using GitHub Actions and Codecov | Codecov](https://about.codecov.io/blog/python-code-coverage-using-github-actions-and-codecov/)
+        * [Combine Coverage for Different Python Versions](https://jugmac00.github.io/blog/combine-coverage-for-different-python-versions/)
+        * [Configuring Test Coverage | Code Climate](https://docs.codeclimate.com/docs/configuring-test-coverage)
+        * [Merging Reports | Codecov](https://docs.codecov.com/docs/merging-reports)
+        * [Features | Codecov](https://about.codecov.io/product/features/)
+        * [Codecov GitHub Action](https://github.com/codecov/codecov-action)
 * [ ] Release 1.1.0 version of trycast.
 * –––
 * (?) Add support for additional *common* non-JSON types:
