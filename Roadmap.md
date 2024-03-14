@@ -2,12 +2,12 @@
 
 * trycast: Enhance to use TypeForm (to satisfy the §"Statically narrowing" goal mentioned in trycast's [[Philosophy]])
     * Standardize TypeForm:
-        * [ ] ▶︎ Draft/shepherd PEP for TypeForm so that it can move to typing module
+        * [ ] ❙ ❙ Draft/shepherd PEP for TypeForm so that it can move to typing module
         * ––
         * [ ] Wait for a Python 3.x to be released with TypeForm in typing
         * [ ] Revise imports of TypeForm to pull from typing module instead of typing_extensions when possible
         * [ ] Release 0.y.1 version of trycast
-    * [ ] ▶︎ Implement TypeForm support in mypy -- https://github.com/python/mypy/issues/9773
+    * [ ] ❙ ❙ Implement TypeForm support in mypy -- https://github.com/python/mypy/issues/9773
     * [ ] Revise {trycast, isassignable} signatures to use TypeForm
 * Fix outstanding major issues & enhancements in the [v1.1 milestone](https://github.com/davidfstr/trycast/milestone/2):
     * [ ] [checkcast: Add API to provide information as to why a type is not "assignable"](https://github.com/davidfstr/trycast/issues/16)
