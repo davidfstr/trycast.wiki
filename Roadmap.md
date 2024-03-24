@@ -1,5 +1,7 @@
 ## Beyond 1.0
 
+* Fix outstanding major issues & enhancements in the [v1.1 milestone](https://github.com/davidfstr/trycast/milestone/2):
+    * [▶︎] [checkcast: Add API to provide information as to why a type is not "assignable"](https://github.com/davidfstr/trycast/issues/16)
 * trycast: Enhance to use TypeForm (to satisfy the §"Statically narrowing" goal mentioned in trycast's [[Philosophy]])
     * Standardize TypeForm:
         * [ ] ❙ ❙ Draft/shepherd PEP for TypeForm so that it can move to typing module
@@ -9,8 +11,6 @@
         * [ ] Release 0.y.1 version of trycast
     * [ ] ❙ ❙ Implement TypeForm support in mypy -- https://github.com/python/mypy/issues/9773
     * [ ] Revise {trycast, isassignable} signatures to use TypeForm
-* Fix outstanding major issues & enhancements in the [v1.1 milestone](https://github.com/davidfstr/trycast/milestone/2):
-    * [ ] [checkcast: Add API to provide information as to why a type is not "assignable"](https://github.com/davidfstr/trycast/issues/16)
 * Improve documentation:
     * [ ] Automate computation of code coverage % across all supported Python versions. Advertise in README prominently. Resources:
         * [Python Code Coverage Using GitHub Actions and Codecov | Codecov](https://about.codecov.io/blog/python-code-coverage-using-github-actions-and-codecov/)
