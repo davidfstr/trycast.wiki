@@ -1,7 +1,13 @@
 ## Beyond 1.0
 
+### v1.1.0
+
 * Fix outstanding major issues & enhancements in the [v1.1 milestone](https://github.com/davidfstr/trycast/milestone/2):
     * [▶︎] [checkcast: Add API to provide information as to why a type is not "assignable"](https://github.com/davidfstr/trycast/issues/16)
+* [ ] Release 1.1.0 version of trycast.
+
+### Future
+
 * trycast: Enhance to use TypeForm (to satisfy the §"Statically narrowing" goal mentioned in trycast's [[Philosophy]])
     * Standardize TypeForm:
         * [ ] ❙ ❙ Draft/shepherd PEP for TypeForm so that it can move to typing module
@@ -19,7 +25,6 @@
         * [Merging Reports | Codecov](https://docs.codecov.com/docs/merging-reports)
         * [Features | Codecov](https://about.codecov.io/product/features/)
         * [Codecov GitHub Action](https://github.com/codecov/codecov-action)
-* [ ] Release 1.1.0 version of trycast.
 * –––
 * (?) Add support for additional *common* non-JSON types:
     * [ ] typing.Iterable
