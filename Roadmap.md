@@ -8,7 +8,8 @@
 
 ### Future
 
-* trycast: Enhance to use TypeForm (to satisfy the §"Statically narrowing" goal mentioned in trycast's [[Philosophy]])
+To satisfy the §"Statically narrowing" goal mentioned in trycast's [[Philosophy]]:
+* Use **TypeForm**, to narrow the caller's argument when passing *a non-Type*
     * Standardize TypeForm:
         * [ ] ❙ ❙ Draft/shepherd PEP for TypeForm so that it can move to typing module
         * ––
@@ -16,7 +17,14 @@
         * [ ] Revise imports of TypeForm to pull from typing module instead of typing_extensions when possible
         * [ ] Release 0.y.1 version of trycast
     * [ ] ❙ ❙ Implement TypeForm support in mypy -- https://github.com/python/mypy/issues/9773
-    * [ ] Revise {trycast, isassignable} signatures to use TypeForm
+    * [ ] Revise {checkcast, trycast, isassignable} signatures to use TypeForm
+* Use **[TypeIs]** instead of TypeGuard, to narrow the caller's argument *in the negative case* (when passing either a Type or a TypeForm)
+    * [ ] Shepherd/assist in completion of related PEP
+    * [ ] Revise {checkcast, trycast, isassignable} signatures to use TypeIs
+
+[TypeIs]: https://peps.python.org/pep-0742/
+
+Also:
 * Improve documentation:
     * [ ] Automate computation of code coverage % across all supported Python versions. Advertise in README prominently. Resources:
         * [Python Code Coverage Using GitHub Actions and Codecov | Codecov](https://about.codecov.io/blog/python-code-coverage-using-github-actions-and-codecov/)
@@ -25,7 +33,8 @@
         * [Merging Reports | Codecov](https://docs.codecov.com/docs/merging-reports)
         * [Features | Codecov](https://about.codecov.io/product/features/)
         * [Codecov GitHub Action](https://github.com/codecov/codecov-action)
-* –––
+
+Support more types:
 * (?) Add support for additional *common* non-JSON types:
     * [ ] typing.Iterable
     * [ ] typing.Iterator
