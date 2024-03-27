@@ -2,7 +2,7 @@
 
 ### v1.2.0
 
-* Fix outstanding major issues & enhancements in the [v1.1 milestone](https://github.com/davidfstr/trycast/milestone/2):
+* Fix outstanding major issues & enhancements in the [v1.2 milestone](https://github.com/davidfstr/trycast/milestone/4):
     * [▶︎] [checkcast: Add API to provide information as to why a type is not "assignable"](https://github.com/davidfstr/trycast/issues/16)
 * [ ] Release 1.1.0 version of trycast.
 
