@@ -3,7 +3,7 @@
 ### v1.2.0
 
 * Fix outstanding major issues & enhancements in the [v1.2 milestone](https://github.com/davidfstr/trycast/milestone/4):
-    * [▶︎] [checkcast: Add API to provide information as to why a type is not "assignable"](https://github.com/davidfstr/trycast/issues/16)
+    * [x] [checkcast: Add API to provide information as to why a type is not "assignable"](https://github.com/davidfstr/trycast/issues/16)
 * [ ] Release
 
 ### Future
@@ -11,7 +11,7 @@
 To satisfy the §"Statically narrowing" goal mentioned in trycast's [[Philosophy]]:
 * Use **TypeForm**, to narrow the caller's argument when passing *a non-Type*
     * Standardize TypeForm:
-        * [ ] ❙ ❙ Draft/shepherd PEP for TypeForm so that it can move to typing module
+        * [ ] ▶︎ Draft/shepherd PEP for TypeForm so that it can move to typing module
         * ––
         * [ ] Wait for a Python 3.x to be released with TypeForm in typing
         * [ ] Revise imports of TypeForm to pull from typing module instead of typing_extensions when possible
