@@ -1,14 +1,9 @@
 ## Beyond 1.0
 
-### v1.2.0
-
-* Fix issues in the [v1.2 milestone](https://github.com/davidfstr/trycast/milestone/4):
-    * [x] [checkcast: Add API to provide information as to why a type is not "assignable"](https://github.com/davidfstr/trycast/issues/16)
-* [ ] Release
-
 ### v1.3.0
 
 * Fix issues in the [v1.3 milestone](https://github.com/davidfstr/trycast/milestone/5):
+    * ...
 
 ### Future
 
