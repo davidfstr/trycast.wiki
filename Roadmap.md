@@ -2,9 +2,13 @@
 
 ### v1.2.0
 
-* Fix outstanding major issues & enhancements in the [v1.2 milestone](https://github.com/davidfstr/trycast/milestone/4):
+* Fix issues in the [v1.2 milestone](https://github.com/davidfstr/trycast/milestone/4):
     * [x] [checkcast: Add API to provide information as to why a type is not "assignable"](https://github.com/davidfstr/trycast/issues/16)
 * [ ] Release
+
+### v1.3.0
+
+* Fix issues in the [v1.3 milestone](https://github.com/davidfstr/trycast/milestone/5):
 
 ### Future
 
@@ -19,7 +23,7 @@ To satisfy the §"Statically narrowing" goal mentioned in trycast's [[Philosophy
     * [ ] ❙ ❙ Implement TypeForm support in mypy -- https://github.com/python/mypy/issues/9773
     * [ ] Revise {checkcast, trycast, isassignable} signatures to use TypeForm
 * Use **[TypeIs]** instead of TypeGuard, to narrow the caller's argument *in the negative case* (when passing either a Type or a TypeForm)
-    * [ ] Shepherd/assist in completion of related PEP
+    * [x] Shepherd/assist in acceptance of related PEP
     * [ ] Revise {checkcast, trycast, isassignable} signatures to use TypeIs
 
 [TypeIs]: https://peps.python.org/pep-0742/
