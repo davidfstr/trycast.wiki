@@ -3,7 +3,7 @@
 ### v1.3.0
 
 * Fix issues in the [v1.3 milestone](https://github.com/davidfstr/trycast/milestone/5):
-    * ...
+    * [ ] Recognize generic TypedDicts, like Point[int] ([#28](https://github.com/davidfstr/trycast/issues/28))
 
 ### Future
 
