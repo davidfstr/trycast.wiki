@@ -2,10 +2,6 @@
 
 ### Future
 
-To satisfy the §"Statically narrowing" goal mentioned in trycast's [[Philosophy]]:
-* [x] Use **TypeForm**, to narrow the caller's argument when passing *a non-Type*
-* [x] Use **TypeIs** instead of TypeGuard, to narrow the caller's argument *in the negative case* (when passing either a Type or a TypeForm)
-
 Reduce: Quirks, Caveats, and Gotchas
 * [ ] Change eval=True default to eval=False [(#41)](https://github.com/davidfstr/trycast/issues/41)
     * Need to fix TypedDict value expression handling to strip qualifiers like `Annotated` even when eval=False
