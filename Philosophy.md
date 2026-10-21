@@ -38,5 +38,3 @@ The backbone of this recognition is the `trycast()` and `isassignable()` functio
           else:
               func_that_expects_object(x)
       ```
-
-    * Achieving the preceding "static narrowing" goals requires that [TypeForm](https://dafoster.net/projects/typeform/) support be added to Python's typing system so that both trycast() and isassignable() can be type-annotated in such a way that typecheckers understand what these functions are doing.
